@@ -1,0 +1,13 @@
+{
+  "itemGroup.nexusperiphia": "Example Mod Tab",
+  "block.nexusperiphia.example_block": "Example Block",
+  "item.nexusperiphia.example_item": "Example Item",
+
+  "nexusperiphia.configuration.title": "Nexus Periphia Configs",
+  "nexusperiphia.configuration.section.nexusperiphia.common.toml": "Nexus Periphia Configs",
+  "nexusperiphia.configuration.section.nexusperiphia.common.toml.title": "Nexus Periphia Configs",
+  "nexusperiphia.configuration.items": "Item List",
+  "nexusperiphia.configuration.logDirtBlock": "Log Dirt Block",
+  "nexusperiphia.configuration.magicNumberIntroduction": "Magic Number Text",
+  "nexusperiphia.configuration.magicNumber": "Magic Number"
+}
